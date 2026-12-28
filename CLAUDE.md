@@ -169,14 +169,14 @@ generated state page template.
 **Mobile navigation is hidden entirely** — `@media (max-width: 600px) { nav { display: none; } }`.
 Under mobile-first indexing that is the version Google evaluates.
 
-**Architecture** — 57 indexable pages for ~2,350 clubs. All 188 California clubs on one page.
-No city-level pages, which is where the actual search demand lives.
+**Architecture** — ~~57 indexable pages for ~2,350 clubs. All 188 California clubs on one page.
+No city-level pages, which is where the actual search demand lives.~~ FIXED: 372 indexable pages, 1,893 verified clubs, 315 city pages.
 
 **Backlinks** — DR 0.1 from 436 referring domains: 97.9% nofollow, zero above UR 10, all acquired
 in a single spike. Treat the referring-domain count as a vanity metric, not progress.
 
-**Count inconsistency** — hero stat says "1,000+ Clubs Listed"; title, meta description,
-og:description, and About section all say "2,350+".
+**Count inconsistency** — ~~hero stat says "1,000+ Clubs Listed"; title, meta description,
+og:description, and About section all say "2,350+".~~ FIXED 2026-12-28: all counts updated to 1,893 (exact) / 1,900+ (rounded).
 
 ## Known data defects (fix in the Sheet, like the Spartan row)
 
@@ -199,7 +199,7 @@ in Phase 2. Outscraper API key was replaced with placeholder in commit 5360dcb.
 |---|---|---|
 | Homepage image payload | 20,243 KB / 38 images | Optimized WebP |
 | Favicon | 4,598 KB | Proper 32/180/ICO set |
-| Indexable pages | 57 | 422 |
+| Indexable pages | 57 | 372 (51 state + 315 city + 5 content + homepage) |
 | Dofollow external links, `/california/` | 284 of 293 | Club links now nofollow |
 | State pages with valid ItemList schema | 0 of 51 | 51 of 51 |
 | Source files publicly accessible | Yes | No (/docs folder) |
